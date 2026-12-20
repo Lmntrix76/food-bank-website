@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-label="Volunteers handing a food parcel to a family"><rect width="520" height="360" rx="28" fill="#fdf0dc"/><rect y="270" width="520" height="90" fill="#cfe3c9"/>
+<circle cx="110" cy="120" r="30" fill="#8a5a26"/><path d="M60 290c0-70 20-130 50-130s50 60 50 130z" fill="#1f5f46"/>
+<circle cx="260" cy="140" r="26" fill="#c98a4b"/><path d="M220 290c0-60 14-110 40-110s40 50 40 110z" fill="#e8892b"/>
+<circle cx="380" cy="170" r="20" fill="#8a5a26"/><path d="M352 290c0-45 10-80 28-80s28 35 28 80z" fill="#5a8fc4"/>
+<circle cx="450" cy="200" r="15" fill="#c98a4b"/><path d="M430 290c0-32 8-55 20-55s20 23 20 55z" fill="#d9534f"/>
+<rect x="150" y="215" width="76" height="58" rx="6" fill="#d69a58" stroke="#8a5a26" stroke-width="4"/><path d="M150 232h76" stroke="#8a5a26" stroke-width="4"/>
+</svg>

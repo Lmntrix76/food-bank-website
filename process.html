@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Record a food parcel distribution for a beneficiary in Durban.">
+  <title>Business Process | Food Bank Management System</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Food Bank logo"><span><strong>Food Bank</strong><small>MANAGEMENT SYSTEM</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="process.html" class="active" aria-current="page">Business Process</a></li><li><a href="parcels.html">Parcels &amp; Info</a></li></ul></nav>
+  </div>
+</header>
+<main>
+  <section class="page-banner"><div class="container"><h1>Business process: parcel distribution</h1><p>Capture a beneficiary, choose a parcel and record the distribution. The system checks the details, the expiry date and the household&rsquo;s need.</p></div></section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">The process</p><h2>From request to record</h2></div>
+      <div class="card-grid">
+        <article class="card"><span class="step-number">1</span><h3>Capture details</h3><p>Enter the beneficiary&rsquo;s name, contact number, address and household size.</p></article>
+        <article class="card"><span class="step-number">2</span><h3>Choose the parcel</h3><p>Select one parcel and how it will be received. The expiry date is checked against the distribution date.</p></article>
+        <article class="card"><span class="step-number">3</span><h3>Calculate</h3><p>One parcel is planned for every 4 people (rounded up). Ticked needs add priority points.</p></article>
+        <article class="card"><span class="step-number">4</span><h3>Record</h3><p>A distribution record is created and added to the log below the form.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container process-layout">
+      <form class="form-panel" id="requestForm" novalidate>
+        <h2>Distribution request form</h2>
+        <fieldset>
+          <legend>1. Beneficiary details</legend>
+          <div class="field"><label for="beneficiaryName">Full name</label><input type="text" id="beneficiaryName" placeholder="e.g. Nomvula Khumalo" autocomplete="name"></div>
+          <div class="field"><label for="contactNumber">Contact number</label><input type="text" id="contactNumber" placeholder="e.g. 0721234567" inputmode="numeric" autocomplete="tel"><p class="hint">10 digits, starting with 0.</p></div>
+          <div class="field"><label for="address">Address</label><input type="text" id="address" placeholder="e.g. 12 Kingfisher Rd, Durban" autocomplete="street-address"></div>
+          <div class="field-row">
+            <div class="field"><label for="adults">Adults in household</label><input type="number" id="adults" min="1" value="1"></div>
+            <div class="field"><label for="children">Children in household</label><input type="number" id="children" min="0" value="0"></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>2. Household needs (tick all that apply)</legend>
+          <label class="option"><input type="checkbox" name="householdNeed" value="2" data-label="Children under 5 years"><span><strong>Children under 5 years</strong><small>Young children in the household</small></span></label><label class="option"><input type="checkbox" name="householdNeed" value="1" data-label="Elderly member (60+)"><span><strong>Elderly member (60+)</strong><small>At least one person aged 60 or older</small></span></label><label class="option"><input type="checkbox" name="householdNeed" value="2" data-label="Person with a disability"><span><strong>Person with a disability</strong><small>A household member living with a disability</small></span></label><label class="option"><input type="checkbox" name="householdNeed" value="3" data-label="No income at present"><span><strong>No income at present</strong><small>No one in the household is earning</small></span></label>
+        </fieldset>
+        <fieldset>
+          <legend>3. Choose one food parcel</legend>
+          <div id="parcelOptions"></div>
+        </fieldset>
+        <fieldset>
+          <legend>4. How will the parcel be received?</legend>
+          <div id="collectionOptions">
+            <label class="option"><input type="radio" name="collectionMethod" value="collection"><span><strong>Collection</strong><small>Beneficiary collects from the food bank</small></span></label>
+            <label class="option"><input type="radio" name="collectionMethod" value="delivery"><span><strong>Delivery</strong><small>Parcel is delivered to the address above</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>5. Date distributed</legend>
+          <div class="field"><label for="distributionDate">Distribution date</label><input type="text" id="distributionDate" placeholder="dd/MM/yyyy" inputmode="numeric"><p class="hint">Use the format dd/MM/yyyy, for example 10/09/2026.</p></div>
+        </fieldset>
+        <div class="btn-row"><button type="submit" class="btn btn-primary">Record distribution</button><button type="reset" class="btn btn-outline">Reset form</button></div>
+      </form>
+      <aside class="result-panel" aria-live="polite">
+        <h2>Result</h2>
+        <div class="result-box" id="resultBox">Complete the form and press <strong>Record distribution</strong> to see the result here.</div>
+        <p class="hint" style="margin-top:1rem">Priority: 5+ points is High, 3&ndash;4 is Medium, otherwise Standard. Households of 6 or more add 1 point.</p>
+      </aside>
+    </div>
+    <div class="container log-section">
+      <h2>Distribution log</h2>
+      <div class="table-wrap"><table><thead><tr><th>Record ID</th><th>Beneficiary</th><th>Parcel</th><th>Parcels</th><th>Date</th><th>Priority</th></tr></thead><tbody id="logBody"></tbody></table></div>
+      <p class="hint" id="logTotal"></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h3>Food Bank Management System</h3><p>Keeping track of beneficiaries, food parcels and distributions so that every parcel reaches a household in need.</p><p>Durban, KwaZulu-Natal, South Africa</p></div>
+    <div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="process.html">Business Process</a></li><li><a href="parcels.html">Parcels &amp; Info</a></li><li><a href="storyboard.html">Site plan &amp; storyboard</a></li></ul></div>
+    <div><h3>Quick links</h3><ul><li><a href="process.html#requestForm">Record a distribution</a></li><li><a href="parcels.html#faq">Frequently asked questions</a></li><li><a href="https://foodforwardsa.org" target="_blank" rel="noopener">About food banking in South Africa</a></li></ul></div>
+  </div>
+  <p class="copyright">&copy; 2026 Food Bank Management System, Durban. All rights reserved.</p>
+</footer>
+<script src="js/menu.js"></script>
+<script src="js/process.js"></script>
+</body>
+</html>

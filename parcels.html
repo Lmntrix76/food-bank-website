@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Food parcel contents, record structure and FAQ for the Durban Food Bank.">
+  <title>Parcels & Information | Food Bank Management System</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Food Bank logo"><span><strong>Food Bank</strong><small>MANAGEMENT SYSTEM</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="process.html">Business Process</a></li><li><a href="parcels.html" class="active" aria-current="page">Parcels &amp; Info</a></li></ul></nav>
+  </div>
+</header>
+<main>
+  <section class="page-banner"><div class="container"><h1>Food parcels &amp; information</h1><p>What our parcels contain, how our records are kept and answers to common questions.</p></div></section>
+
+  <section class="section" id="all-parcels">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Parcel stock</p><h2>All food parcels on record</h2></div>
+      <div class="card-grid"><article class="card parcel-card"><h3>Parcel 1 <span class="tag">Staples</span></h3><p>Maize meal, beans, cooking oil</p><p class="expiry">Expiry date: 15/09/2026</p></article><article class="card parcel-card"><h3>Parcel 2 <span class="tag">Staples</span></h3><p>Rice, canned vegetables, sugar</p><p class="expiry">Expiry date: 01/10/2026</p></article><article class="card parcel-card"><h3>Parcel 3 <span class="tag">Fresh &amp; spreads</span></h3><p>Bread, peanut butter, powdered milk</p><p class="expiry">Expiry date: 20/08/2026</p></article><article class="card parcel-card"><h3>Parcel 4 <span class="tag">Pantry</span></h3><p>Pasta, tinned fish, tea</p><p class="expiry">Expiry date: 05/11/2026</p></article><article class="card parcel-card"><h3>Parcel 5 <span class="tag">Household</span></h3><p>Lentils, salt, soap, sanitary pads</p><p class="expiry">Expiry date: 30/09/2026</p></article></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="records">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Our records</p><h2>What the system keeps</h2><p>Three linked tables hold all of the Food Bank&rsquo;s information.</p></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Record</th><th>Information stored</th><th>Used for</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Beneficiary</strong></td><td>ID, name, address, contact number</td><td>Knowing who we help and how to reach them</td></tr>
+          <tr><td><strong>Parcel</strong></td><td>ID, contents, expiry date</td><td>Planning stock and avoiding expired food</td></tr>
+          <tr><td><strong>Distribution</strong></td><td>Record ID, beneficiary ID, parcel ID, date</td><td>Linking each parcel to the household that received it</td></tr>
+        </tbody></table></div>
+      <div class="btn-row"><a class="btn btn-primary" href="process.html">Record a distribution</a></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container split">
+      <div><p class="eyebrow">FAQ</p><h2>Frequently asked questions</h2><details><summary>Who can receive a food parcel?</summary><p>Anyone registered as a beneficiary. We keep their name, address and contact number so we can reach them.</p></details><details><summary>How is the number of parcels decided?</summary><p>One parcel is planned for every four people in the household, rounded up. A household of five receives two parcels.</p></details><details><summary>What happens to parcels that have expired?</summary><p>They are not distributed. The system compares the expiry date with the distribution date and blocks expired parcels.</p></details><details><summary>What is the priority level?</summary><p>Households with young children, elderly members, a person with a disability or no income earn priority points, so the greatest need is served first.</p></details><details><summary>Can a distribution be traced later?</summary><p>Yes. Each distribution record links one beneficiary, one parcel and a date, so it can be searched by record ID or beneficiary.</p></details></div>
+      <div><img src="images/community.svg" alt="Volunteers and families gathered around a food parcel" width="520" height="360" loading="lazy">
+        <p style="margin-top:1.2rem">We serve households across Durban, including Berea, Musgrave, Umgeni Road and Florida Road. Learn more about food banking in South Africa at <a href="https://foodforwardsa.org" target="_blank" rel="noopener">FoodForward SA</a>.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h3>Food Bank Management System</h3><p>Keeping track of beneficiaries, food parcels and distributions so that every parcel reaches a household in need.</p><p>Durban, KwaZulu-Natal, South Africa</p></div>
+    <div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="process.html">Business Process</a></li><li><a href="parcels.html">Parcels &amp; Info</a></li><li><a href="storyboard.html">Site plan &amp; storyboard</a></li></ul></div>
+    <div><h3>Quick links</h3><ul><li><a href="process.html#requestForm">Record a distribution</a></li><li><a href="parcels.html#faq">Frequently asked questions</a></li><li><a href="https://foodforwardsa.org" target="_blank" rel="noopener">About food banking in South Africa</a></li></ul></div>
+  </div>
+  <p class="copyright">&copy; 2026 Food Bank Management System, Durban. All rights reserved.</p>
+</footer>
+<script src="js/menu.js"></script>
+</body>
+</html>

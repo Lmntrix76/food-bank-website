@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Site plan and storyboard for the Food Bank website.">
+  <title>Site plan & Storyboard | Food Bank Management System</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/storyboard.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Food Bank logo"><span><strong>Food Bank</strong><small>MANAGEMENT SYSTEM</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="process.html">Business Process</a></li><li><a href="parcels.html">Parcels &amp; Info</a></li></ul></nav>
+  </div>
+</header>
+<main>
+  <section class="page-banner"><div class="container"><h1>Site plan &amp; storyboard</h1><p>How the Food Bank website is organised and what each page looks like.</p></div></section>
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Section 1</p><h2>Site plan</h2><p>Home is the entry point. Every page is one click from the others through the shared header menu.</p></div>
+      <div class="plan">
+        <div class="plan-node home">Home<small>index.html</small></div>
+        <div class="plan-row">
+          <div class="plan-node">Business Process<small>process.html &ndash; form and log</small></div>
+          <div class="plan-node">Parcels &amp; Info<small>parcels.html &ndash; stock, records, FAQ</small></div>
+          <div class="plan-node">Site plan &amp; storyboard<small>storyboard.html</small></div>
+        </div>
+      </div>
+      <p class="plan-note">All pages link back to Home through the logo and the Home menu item. Business Process and Parcels &amp; Info also link to each other.</p>
+      <div class="table-wrap" style="margin-top:2rem"><table class="nav-table"><thead><tr><th>Page</th><th>Links to</th><th>Reached from</th></tr></thead><tbody><tr><td>Home (index.html)</td><td>Business Process, Parcels &amp; Info, Storyboard, sections #how-it-works and #parcels</td><td>Header menu, hero buttons, step and parcel cards, footer</td></tr><tr><td>Business Process (process.html)</td><td>Home, Parcels &amp; Info</td><td>Header menu, brand logo, footer, form section</td></tr><tr><td>Parcels &amp; Info (parcels.html)</td><td>Home, Business Process, sections #all-parcels, #records, #faq</td><td>Header menu, buttons, footer</td></tr><tr><td>Site plan &amp; storyboard (storyboard.html)</td><td>Home and all pages</td><td>Header menu, footer</td></tr></tbody></table></div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Section 1</p><h2>Storyboard</h2><p>Each frame shows the layout of a page. Dashed boxes are areas of content, solid boxes are graphics.</p></div>
+      <div class="legend"><span>Header + navigation</span><span>Main content</span><span>Graphics</span><span>Buttons in [brackets]</span><span>Footer</span></div>
+      <div class="frames"><article class="frame"><h3>Frame 1: Home page</h3><p class="file">index.html</p><div class="wire"><div class="w-head"><b>[Logo] Food Bank</b><span>Home | Business Process | Parcels &amp; Info</span></div><div class="w-hero"><span><b>PAGE TITLE / H1</b><br>Intro text<br>[Record a distribution] [See parcels]</span><span class="w-img" style="border-style:solid">Graphic 1: parcels</span></div><div class="w-cards"><span>Step 1<br>Graphic 2</span><span>Step 2<br>Graphic 3</span><span>Step 3<br>Graphic 4</span></div><div class="w-cards"><span>Parcel 1</span><span>Parcel 4</span><span>Parcel 5</span></div><div class="w-hero"><span class="w-img">Graphic 5: community</span><span><b>Why records matter</b><br>Tick list</span></div><div class="w-cta">CALL TO ACTION: [Start now] [Read the FAQ]</div><div class="w-foot">FOOTER: name, location, page links, quick links, copyright</div></div><ul><li>Header and navigation repeat on every page.</li><li>Hero buttons link to the process page and the parcels page.</li><li>Step cards explain the three records; parcel cards link to the full list.</li><li>Call-to-action band sends visitors to the form.</li></ul></article><article class="frame"><h3>Frame 2: Business process page</h3><p class="file">process.html</p><div class="wire"><div class="w-head"><b>[Logo] Food Bank</b><span>Home | Business Process | Parcels &amp; Info</span></div><div class="w-cta">PAGE BANNER: Business process</div><div class="w-cards"><span>1 Capture</span><span>2 Choose</span><span>3 Calculate</span></div><div class="w-form"><span><b>FORM</b><br>Text: name, contact, address, date<br>Number: adults, children<br>Checkboxes: household needs<br>Radio: parcel; collection method<br>[Record distribution] [Reset]</span><span><b>RESULT PANEL</b><br>Messages, summary, priority badge</span></div><div>DISTRIBUTION LOG (table + totals)</div><div class="w-foot">FOOTER: name, location, page links, quick links, copyright</div></div><ul><li>Submit validates every field and shows errors in the result panel.</li><li>An alert confirms success or failure.</li><li>Parcel options are built from the stock data.</li><li>Each saved record appears in the log table.</li></ul></article><article class="frame"><h3>Frame 3: Parcels &amp; information page</h3><p class="file">parcels.html</p><div class="wire"><div class="w-head"><b>[Logo] Food Bank</b><span>Home | Business Process | Parcels &amp; Info</span></div><div class="w-cta">PAGE BANNER: Food parcels &amp; information</div><div class="w-cards"><span>Parcel 1</span><span>Parcel 2</span><span>Parcel 3</span></div><div class="w-cards"><span>Parcel 4</span><span>Parcel 5</span><span>[Process]</span></div><div>TABLE: Beneficiary | Parcel | Distribution</div><div class="w-hero"><span><b>FAQ</b><br>5 expandable questions</span><span class="w-img">Graphic: community + external link</span></div><div class="w-foot">FOOTER: name, location, page links, quick links, copyright</div></div><ul><li>Parcel cards list contents and expiry dates.</li><li>The records table explains what is stored.</li><li>FAQ answers the common questions; an external link points to FoodForward SA.</li></ul></article></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h3>Food Bank Management System</h3><p>Keeping track of beneficiaries, food parcels and distributions so that every parcel reaches a household in need.</p><p>Durban, KwaZulu-Natal, South Africa</p></div>
+    <div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="process.html">Business Process</a></li><li><a href="parcels.html">Parcels &amp; Info</a></li><li><a href="storyboard.html">Site plan &amp; storyboard</a></li></ul></div>
+    <div><h3>Quick links</h3><ul><li><a href="process.html#requestForm">Record a distribution</a></li><li><a href="parcels.html#faq">Frequently asked questions</a></li><li><a href="https://foodforwardsa.org" target="_blank" rel="noopener">About food banking in South Africa</a></li></ul></div>
+  </div>
+  <p class="copyright">&copy; 2026 Food Bank Management System, Durban. All rights reserved.</p>
+</footer>
+<script src="js/menu.js"></script>
+</body>
+</html>
